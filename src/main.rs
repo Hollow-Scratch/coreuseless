@@ -1,3 +1,6 @@
+mod app;
+mod is_even;
+
 fn main() {
-    println!("Hello, world!");
+    app::run();
 }
